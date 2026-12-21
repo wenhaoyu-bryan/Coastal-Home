@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#f8f6ef" />
+    <title>Coastal Home</title>
+    <link rel="icon" href="./prints/harbor.svg" />
+  </head>
+  <body>
+    <main class="place">
+      <picture class="poster">
+        <source
+          media="(orientation: portrait)"
+          srcset="./open/cabin-portrait.webp"
+        />
+        <img src="./open/cabin.webp" alt="" fetchpriority="high" />
+      </picture>
+      <div class="room" id="objects"></div>
+      <div id="notice" role="status" hidden></div>
+    </main>
+    <footer>
+      <strong id="title"></strong>
+      <nav>
+        <button
+          id="legend"
+          aria-pressed="false"
+          aria-controls="objects"
+        ></button>
+        <a href="#journal" id="journal"></a>
+        <a href="#projects" id="projects"></a>
+        <a href="#study" id="study"></a>
+        <button class="step-out"><span></span> ↗</button>
+      </nav>
+      <div class="tools">
+        <button id="surf" aria-pressed="false"></button><a id="lang"></a>
+      </div>
+    </footer>
+    <dialog id="scene" aria-labelledby="heading">
+      <header>
+        <h1 id="heading"></h1>
+        <button id="close"></button>
+      </header>
+      <section id="page"></section>
+    </dialog>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

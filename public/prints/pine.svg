@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 600 800">
+<defs>
+  <pattern id="paper" width="29" height="31" patternUnits="userSpaceOnUse">
+    <path d="M0 1h29M0 9h29M0 18h29M0 26h29M5 0v31M17 0v31M24 0v31" stroke="#fff8dc" opacity=".17" stroke-width=".7"/>
+    <path d="M2 4h5m13 0h2M8 14h9m6 7h5M11 24h3M1 30h9" stroke="#243e3a" opacity=".13"/>
+  </pattern>
+</defs>
+<defs>
+  <g id="needles">
+    <path d="M-90 10Q-96-3-70-7q4-13 29-12 10-21 35-14 14-20 37 4l14-2q20 1 21 12l13 4q24 8 11 16l13 7-71-3-29 4-31-2-28 5Z" fill="#1c4842"/>
+    <path d="M-70-7q14-15 29-12 20-22 35-14 13-17 37 4l-18 4-22-4-13 11-28 2ZM25-19q11-18 28-8l13 8-17-2 22 10Z" fill="#67825b"/>
+    <path d="M-41-10l-12 6 35-5-8 5 62-8-12 5" stroke="#97a16d" fill="none" stroke-width="2"/>
+  </g>
+</defs>
+<rect width="600" height="800" fill="#f3e9c6"/>
+<circle cx="451" cy="241" r="91" fill="#e28147"/>
+<path d="M0 403l124-36 91 11 71 24 80-39 84-14 72-41 78-22v166H0Z" fill="#a5b9a3"/>
+<path d="M149 450l162-35 76 2 82-27 34-20 57-8 40-37v132H149Z" fill="#5c8880"/>
+<path d="M0 440h600v360H0Z" fill="#649f94"/>
+<path d="M0 559l124-51 135 25 165-14 97-6 79-20v307H0Z" fill="#30757b"/>
+<path d="M400 457l106-4-20 6ZM331 492l142-10-44 9zM505 527l95-5-42 8zM215 577l162-17-86 16zM356 607l132-9 43 4-95 5zM103 684l197-19-33 9z" fill="#f3e9c6"/>
+<path d="M0 660Q211 575 199 483q-4-57 58-115l33-65-30 3 17-34 46-98-20 103 105-89-3 20-104 118-37 62 135-60 49-55-22 59 90-15-129 56-160 90q36 113-47 171L0 780Z" fill="#2b3934"/>
+<path d="M0 662q206-89 199-179-5-72 66-118l-45 76-3 79-30 61-52 42 20-45Z" fill="#966547"/>
+<path d="M203 520l12-98-83-105-75-59 86 38-29-91 55 103 58 66 44-12-61 77Z" fill="#2b3934"/>
+<path d="M0 652l83-18 101 16 88 32 77 49 95 28 43 41H0Z" fill="#253939"/>
+<path d="M0 652l83-18 101 16 81 30 44 33-85-25-21 8-87-24-82 14Z" fill="#b48759"/>
+<g>
+  <use href="#needles" transform="translate(112 240) rotate(5) scale(1.2)"/>
+  <use href="#needles" transform="translate(207 308) rotate(12) scale(.86)"/>
+  <use href="#needles" transform="translate(396 334) rotate(-10) scale(.96)"/>
+  <use href="#needles" transform="translate(465 291) rotate(-7) scale(.95)"/>
+  <use href="#needles" transform="translate(287 269) rotate(-10) scale(.62)"/>
+  <use href="#needles" transform="translate(317 191) rotate(-12) scale(1.42)"/>
+  <use href="#needles" transform="translate(383 145) rotate(-8) scale(.88)"/>
+  <use href="#needles" transform="translate(91 617) rotate(11) scale(1.2)"/>
+  <use href="#needles" transform="translate(255 667) rotate(18) scale(.6)"/>
+</g>
+<rect x="9" y="9" width="582" height="782" fill="none" stroke="#faf0d7" stroke-width="18"/>
+<rect width="100%" height="100%" fill="url(#paper)"/>
+</svg>

@@ -1,0 +1,110 @@
+{
+  "title": {
+    "en": "Coastal Home",
+    "zh": "海边房车"
+  },
+  "projects": [
+    {
+      "title": {
+        "en": "Coastal Home",
+        "zh": "海边房车"
+      },
+      "summary": {
+        "en": "Drag a line through this room. See the mesh, then bring back the light.",
+        "zh": "推开画面里的分界线，从三角网格到午后的光，看这辆房车如何搭起来。"
+      },
+      "href": "#study"
+    },
+    {
+      "title": {
+        "en": "One shot",
+        "zh": "一记三分"
+      },
+      "summary": {
+        "en": "Scrub through a shot from release to rebound, one frame at a time.",
+        "zh": "拖动时间轴，从出手到反弹，慢放一条投篮轨迹。"
+      },
+      "href": "#court"
+    },
+    {
+      "title": {
+        "en": "The source",
+        "zh": "打开源码"
+      },
+      "summary": {
+        "en": "Take the keys. Use the project and its Codex guide to build your own place.",
+        "zh": "带上这套项目和 Codex 指南，搭一个自己的空间。"
+      },
+      "href": "https://github.com/wenhaoyu-bryan/Coastal-Home"
+    }
+  ],
+  "notes": [
+    {
+      "title": {
+        "en": "The view from the table",
+        "zh": "坐在桌边"
+      },
+      "body": {
+        "en": "I keep coming back to this seat. From here the line of the horizon just clears the rim of the glass. Move the sun down to six and the whole table turns amber.",
+        "zh": "最喜欢的还是靠窗的座位。坐下来，海平线刚好越过玻璃杯口。把时间拨到傍晚六点，整张桌子就会泛起琥珀色。"
+      }
+    },
+    {
+      "title": {
+        "en": "On the other side of the door",
+        "zh": "门的另一边"
+      },
+      "body": {
+        "en": "The shortest walk here is from the table to the shore. Open the door, step out and turn around. The window you were looking through is right there.",
+        "zh": "从桌边到海滩只用几步。推开车门，下车，再回头看。刚刚望出去的那扇窗，原来就在眼前。"
+      }
+    }
+  ],
+  "prints": [
+    {
+      "id": "harbor",
+      "file": "prints/harbor.svg",
+      "caption": {
+        "en": "A quiet harbor",
+        "zh": "小港"
+      },
+      "focus": 50
+    },
+    {
+      "id": "headland",
+      "file": "prints/headland.svg",
+      "caption": {
+        "en": "Around the headland",
+        "zh": "绕过海岬"
+      },
+      "focus": 50
+    },
+    {
+      "id": "dusk",
+      "file": "prints/dusk.svg",
+      "caption": {
+        "en": "Last light",
+        "zh": "日落时分"
+      },
+      "focus": 50
+    },
+    {
+      "id": "pine",
+      "file": "prints/pine.svg",
+      "caption": {
+        "en": "Under the pines",
+        "zh": "松林"
+      },
+      "focus": 50
+    },
+    {
+      "id": "breakfast",
+      "file": "prints/breakfast.svg",
+      "caption": {
+        "en": "Breakfast for one",
+        "zh": "一人早餐"
+      },
+      "focus": 50
+    }
+  ]
+}
